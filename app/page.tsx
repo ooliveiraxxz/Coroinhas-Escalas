@@ -1,2 +1,3 @@
-import System from '@/components/System';
-export default function Home(){return <System/>}
+import OfficialShutdown from '@/components/OfficialShutdown';
+
+export default function Home(){return <OfficialShutdown/>}
